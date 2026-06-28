@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MB 88F — Support</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin:0; background:#1a1712; color:#ece6d8;
+    font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  .wrap { max-width:720px; margin:0 auto; padding:40px 22px 80px; }
+  h1 { font-size:1.7rem; margin:0 0 4px; }
+  h2 { font-size:1.15rem; margin:32px 0 8px; color:#e8b057; }
+  .tag { color:#9a917e; font-size:.9rem; margin-bottom:28px; }
+  a { color:#8fbede; }
+  .rule { height:1.5px; background:#e8b057; opacity:.5; border:0; margin:24px 0; }
+  strong { color:#fff; }
+  .q { color:#fff; font-weight:600; margin-top:18px; }
+  code { background:#2a251d; padding:1px 6px; border-radius:5px; font-size:.9em; }
+  footer { margin-top:40px; color:#9a917e; font-size:.85rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>MB&nbsp;88F — Support</h1>
+  <div class="tag">Fraction RPN Calculator for the shop</div>
+
+  <p>MB&nbsp;88F is a Reverse Polish Notation (RPN) calculator that works in <strong>exact
+  fractions</strong> — every value is kept as a whole-number numerator over a whole-number
+  denominator, so the math never drifts. It has a four-register stack, mixed-number entry,
+  tape-measure rounding (1/8 to 1/64), fraction&nbsp;↔&nbsp;decimal conversion, unit tagging
+  and conversion (IN / FT / MM / MT), and a built-in user manual and cheat sheet.</p>
+
+  <hr class="rule">
+
+  <h2>Getting help inside the app</h2>
+  <p>Tap the <strong>gear icon</strong> (top-right) to open Settings, then choose
+  <strong>User Manual</strong> for a full walkthrough or <strong>Cheat Sheet</strong> for a
+  quick key reference. Most questions are answered there.</p>
+
+  <h2>Frequently asked questions</h2>
+
+  <p class="q">How do I enter a fraction?</p>
+  <p>Use the <code>b/c</code> key: press <code>3</code> <code>b/c</code> <code>4</code> for
+  3/4. For a mixed number, use <code>SPC</code> for the gap: <code>2</code> <code>SPC</code>
+  <code>1</code> <code>b/c</code> <code>2</code> gives 2&nbsp;1/2.</p>
+
+  <p class="q">There is no equals key — how does it work?</p>
+  <p>It's RPN. Key a number, press <code>ENTER</code> to push it up the stack, key the next
+  number, then press the operation. Example: <code>3</code> <code>b/c</code> <code>4</code>
+  <code>ENTER</code> <code>1</code> <code>b/c</code> <code>2</code> <code>+</code> shows
+  1&nbsp;1/4.</p>
+
+  <p class="q">What do the gold Φ and blue Γ keys do?</p>
+  <p>They are shift keys. <strong>Φ</strong> reaches the gold labels (mode, decimal places,
+  fraction/decimal conversion, clear-all). <strong>Γ</strong> reaches the blue labels
+  (1/x, x², √x, ½x to find a centerline, 2x to double, roll-up, and last-x).</p>
+
+  <p class="q">How do I round to a tape-measure fraction?</p>
+  <p>Press <code>1/8</code>, <code>1/16</code>, <code>1/32</code>, or <code>1/64</code> to
+  round the displayed value to that increment. Press <code>TRU</code> to restore the exact
+  original value.</p>
+
+  <p class="q">How do I convert between inches and millimeters?</p>
+  <p>Tag a value by tapping <code>IN</code>, <code>FT</code>, <code>MM</code>, or
+  <code>MT</code>. Then tap a different unit key to convert to it exactly.</p>
+
+  <h2>Contact</h2>
+  <p>Still stuck, found a bug, or have a suggestion? Email
+  <a href="mailto:baymanpllc@gmail.com">baymanpllc@gmail.com</a> and I'll get back to you.</p>
+
+  <footer>
+    MB&nbsp;88F · Fraction RPN Calculator &nbsp;·&nbsp; <a href="privacy.html">Privacy Policy</a>
+  </footer>
+</div>
+</body>
+</html>
